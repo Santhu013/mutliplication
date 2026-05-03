@@ -1,0 +1,10 @@
+package com.example;
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+public class AppTest {
+  @Test
+  public void testMultiply() {
+  App obj = new App();
+  assertEquals(20, obj.multiply(5, 4));
+}
+}
